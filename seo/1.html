@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stripe approval rate by country real data from founders — FounderPath</title>
+<meta name="description" content="If you are a founder running payments through Stripe and your approval rate suddenly tanks when you start selling into certain countries, yo">
+<meta property="og:type" content="article"><meta property="og:title" content="Stripe approval rate by country real data from founders — FounderPath">
+<style>
+:root{--ink:#0d1b2a;--bg:#f5f8fb;--card:#fff;--teal:#0b7d73;--muted:#5a6b7b;--line:#e3eaf1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"PingFang SC",system-ui,sans-serif;color:var(--ink);
+background:var(--bg);line-height:1.75;-webkit-text-size-adjust:100%}
+.wrap{max-width:680px;margin:0 auto;padding:24px 20px 60px}
+.back{display:inline-block;color:var(--teal);text-decoration:none;font-size:.9rem;margin-bottom:20px}
+h1{font-size:clamp(1.5rem,1.2rem+2vw,2rem);line-height:1.25;letter-spacing:-.02em;margin-bottom:16px}
+.intro{font-size:1.08rem;color:#26323f;margin-bottom:8px}
+h2{font-size:1.15rem;margin:26px 0 6px;letter-spacing:-.01em}
+p{margin-bottom:6px;color:#2c3a47}
+.takeaway{background:#e3f4f1;border-left:3px solid var(--teal);border-radius:10px;
+padding:16px 18px;margin:28px 0;font-weight:600}
+.cta{display:block;text-align:center;background:linear-gradient(135deg,#0e9488,#0b7d73);
+color:#fff;text-decoration:none;font-weight:700;padding:15px;border-radius:12px;margin:24px 0}
+.disc{background:#fff8ec;border:1px solid #f4e3c1;color:#7a5c1e;border-radius:10px;
+padding:12px 14px;font-size:.82rem;line-height:1.6;margin-top:24px}
+footer{color:#8a98a6;font-size:.78rem;margin-top:20px;text-align:center}
+</style></head><body><div class="wrap">
+<a class="back" href="../index.html">← Back to FounderPath</a>
+<h1>Stripe approval rate by country real data from founders</h1>
+<p class="intro">If you are a founder running payments through Stripe and your approval rate suddenly tanks when you start selling into certain countries, you are not alone. A lot of builders spend weeks blaming their checkout flow, their pricing, or their product — when the real culprit is geography, issuing banks, and a few friction points nobody warns you about upfront. Here is what founders who have actually shipped products across multiple markets have pieced together from hard experience.</p>
+<h2>Country matters more than your funnel</h2><p>Your conversion rate in the US or Australia can look healthy while the exact same checkout bombs in Southeast Asia or Latin America. It is not your copy or your UX — it is the payment rails underneath. Cards issued in some regions have stricter 3DS requirements, higher bank-side decline rates, or outright blocks on cross-border transactions. Stripe processes the request but the issuing bank is the final gatekeeper, and that behaviour varies wildly by country.</p><h2>What founders actually report seeing</h2><p>Without citing specific rates — they shift constantly and depend on your product category and Stripe account history — the pattern founders consistently describe runs like this: North America, the UK, and Australia tend to behave well; parts of Southeast Asia, the Middle East, and Latin America see noticeably more friction. The variance is not always predictable either. Some founders report better luck with Mexico than Indonesia, others the opposite. Your actual results will depend on average order value, how long your Stripe account has been active, and your dispute history.</p><h2>3DS friction is the silent approval killer</h2><p>In markets where 3D Secure authentication is heavily enforced by issuing banks, a chunk of customers simply drop off during the extra verification step — not because they do not want to pay, but because the SMS does not arrive, the bank app is buggy, or they lose patience. Stripe Radar handles some of this automatically, but for high-friction markets many founders find that adding local payment methods like GrabPay, GCash, or PIX alongside card dramatically improves completion rates.</p><h2>Your account age and dispute rate matter</h2><p>New Stripe accounts processing volume in regions Stripe treats as higher-risk can trigger more conservative automated decisions — this is a well-known early-stage pain point. Founders who have been on Stripe longer with clean dispute records generally report fewer surprise declines. If you are new and targeting markets with higher baseline friction, expect a rougher initial phase. Keeping your dispute rate low is the single highest-leverage thing within your direct control.</p><h2>When a second processor starts making sense</h2><p>Some founders running meaningful volume in specific regions end up routing certain countries through a local acquirer — Adyen, Checkout.com, or a local gateway — while keeping Stripe for their core markets. This is rarely necessary at early stage, but if you are consistently seeing approval gaps in a country that genuinely matters to your business, it is worth exploring. For processor fees, settlement terms, and compliance requirements, treat anything you read in articles as a starting point only and confirm directly with each provider or a licensed payments consultant.</p>
+<div class="takeaway">👉 Pull your Stripe approval rate report broken down by country today, find your single worst-performing market, then test whether adding one local payment method or routing that country through a regional acquirer closes the gap — that one change typically moves the needle faster than any funnel tweak.</div>
+<a class="cta" href="../index.html#join">Get the full checklist + early access →</a>
+<div class="disc">⚠️ General reference based on public information — not professional advice. Always verify specifics with official sources or a qualified professional.</div>
+<footer>© FounderPath</footer>
+</div></body></html>
